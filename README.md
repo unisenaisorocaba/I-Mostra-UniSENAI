@@ -15,7 +15,7 @@ A apresentação final dos projetos ocorrerá durante a:
 
 ### **I Mostra de Projetos Integradores UniSENAI SP – Campus Sorocaba**
 
-📆 **Período:** 08 a 12 de junho <br>
+📆 **Período:** 15 a 18 de junho <br>
 ⏰ **Horário:** das 19h as 22h <br>
 📍 **Formato:** Exposição (feira)
 
