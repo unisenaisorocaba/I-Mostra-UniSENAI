@@ -129,7 +129,7 @@ Na disciplina de Linguagem de Programação, os critérios de avaliação são o
 > **Importante:** Não é necessário desenvolver código em Java para esta disciplina. A avaliação dos critérios será realizada com base na lógica e na estrutura do código em JavaScript desenvolvido no contexto de Desenvolvimento Web Front-end.
 
 
-## Tecnologias da Informação e Conectividade - Profs André e Cainã
+## Tecnologias da Informação e Conectividade - Recomendado mas não obrigatório constar - Profs André e Cainã
 
 Na disciplina de Tecnologias da Informação e Conectividade, os critérios de avaliação têm caráter complementar ao projeto integrador, com foco em pesquisa e compreensão dos conceitos de redes aplicados ao sistema desenvolvido. Não é esperado o desenvolvimento prático de infraestrutura, mas sim a capacidade do grupo de analisar e explicar como sua solução funcionaria em termos de comunicação, conectividade e ambiente de rede.
 
